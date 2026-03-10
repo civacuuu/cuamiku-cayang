@@ -1,0 +1,192 @@
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:linear-gradient(160deg,#ff7aa2,#ffc1d6);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+color:white;
+}
+
+/* halaman pembuka */
+
+.intro{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(160deg,#ff7aa2,#ffc1d6);
+z-index:10;
+}
+
+.intro h1{
+font-family:'Great Vibes', cursive;
+font-size:45px;
+margin-bottom:10px;
+}
+
+.intro button{
+margin-top:20px;
+padding:14px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4b7d;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.intro button:hover{
+transform:scale(1.05);
+}
+
+/* halaman utama */
+
+#main{
+display:flex;
+justify-content:center;
+align-items:center;
+width:100%;
+height:100vh;
+}
+
+/* card */
+
+.card{
+background:rgba(255,255,255,0.35);
+backdrop-filter:blur(15px);
+padding:35px 25px;
+border-radius:25px;
+width:85%;
+max-width:360px;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+animation:fadeIn 1.5s;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* foto awal */
+
+.foto{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+border:3px solid white;
+}
+
+/* judul */
+
+h1{
+font-family:'Great Vibes', cursive;
+font-size:36px;
+margin-bottom:5px;
+}
+
+h2{
+font-size:16px;
+opacity:0.9;
+margin-bottom:20px;
+}
+
+#text{
+font-size:17px;
+line-height:1.8;
+min-height:120px;
+}
+
+/* tombol */
+
+button{
+margin:10px;
+padding:12px 22px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4b7d;
+font-weight:600;
+font-size:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#akhir{
+margin-top:20px;
+font-size:18px;
+font-weight:500;
+}
+
+.hidden{
+display:none;
+}
+
+/* foto akhir */
+
+.akhir-foto{
+margin-top:25px;
+animation:fadeIn 2s;
+}
+
+.akhir-foto img{
+width:200px;
+height:200px;
+border-radius:20px;
+object-fit:cover;
+border:4px solid white;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+margin-bottom:10px;
+}
+
+.akhir-foto p{
+font-family:'Great Vibes', cursive;
+font-size:32px;
+}
+
+/* animasi hati */
+
+.hearts{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+}
+
+.heart{
+position:absolute;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
